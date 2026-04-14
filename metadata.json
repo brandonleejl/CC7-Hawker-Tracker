@@ -1,0 +1,11 @@
+{
+  "name": "Hawker Tracker",
+  "description": "AI-powered nutritional tracker for Singaporean hawker food. Identify dishes from photos, track daily macros, and get personalized health advice.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "vision",
+    "ai-analysis"
+  ]
+}
